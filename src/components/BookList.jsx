@@ -10,7 +10,7 @@ function BookList({ addedIds, addedBooks, onAdd }) {
     const text = `${book.title} ${book.author} ${book.language}`.toLowerCase();
     return text.includes(query.trim().toLowerCase());
   });
-
+  
   return (
     <section className="book-list">
       <div className="book-list__toolbar">
